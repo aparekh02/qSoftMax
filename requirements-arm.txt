@@ -1,0 +1,25 @@
+# Requirements for QSoftmax on ARM
+# Optimized for ARM64 (Apple Silicon / Neoverse / Graviton)
+
+# Core numerical computing
+numpy>=1.24.0
+
+# ONNX Runtime - ARM optimized
+# For Apple Silicon, use: pip install onnxruntime-silicon
+# For Linux ARM64, use: pip install onnxruntime
+onnx>=1.14.0
+onnxruntime>=1.16.0
+
+# Visualization
+matplotlib>=3.7.0
+
+# Scientific computing
+scipy>=1.11.0
+
+# Optional: PyTorch with ARM optimizations
+# Uncomment for PyTorch benchmarks:
+# torch>=2.1.0
+
+# Optional: For Llama-2 benchmarks
+# transformers>=4.35.0
+# accelerate>=0.24.0
