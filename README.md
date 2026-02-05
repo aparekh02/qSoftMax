@@ -338,6 +338,7 @@ QSoftmax requires complex arithmetic. We implement efficient methods:
 - [ ] CUDA implementation for GPU acceleration
 - [ ] Integration with PyTorch/JAX autograd
 - [ ] Hybrid attention (softmax for local, QSoftmax for global)
+**- [ ] Implement on SVE2, as underrepresented and can benefit from this framework.**
 
 ### Research Directions
 
@@ -371,9 +372,9 @@ If you use QSoftmax in your research, please cite:
 ```bibtex
 @software{qsoftmax2024,
   title={QSoftmax: Quantum-Inspired Softmax for Attention Mechanisms},
-  author={[Your Name]},
-  year={2024},
-  url={https://github.com/yourusername/qsoftmax}
+  author={Aksh Parekh},
+  year={2026},
+  url={https://github.com/aparekh02/qsoftmax}
 }
 ```
 
@@ -388,7 +389,7 @@ If you use QSoftmax in your research, please cite:
 
 ## License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+This project is licensed under the MIT License.
 
 ---
 
