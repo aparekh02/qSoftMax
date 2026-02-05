@@ -338,7 +338,7 @@ QSoftmax requires complex arithmetic. We implement efficient methods:
 - [ ] CUDA implementation for GPU acceleration
 - [ ] Integration with PyTorch/JAX autograd
 - [ ] Hybrid attention (softmax for local, QSoftmax for global)
-**- [ ] Implement on SVE2, as underrepresented and can benefit from this framework.**
+- [ ] **Implement on SVE2, as underrepresented and can benefit from this framework.**
 
 ### Research Directions
 
